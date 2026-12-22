@@ -1,11 +1,15 @@
 # Technical Document: Infrastructure and Services for the C-Project Network
 
+> **Status: design proposal.** This document describes intended behavior, not implemented software. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
+>
+> The technologies named below are being evaluated; none has been selected or deployed.
+
 ## 1. Introduction
 
 The Carbon Project Foundation (C-Project) aims to build a decentralized network independent of centralized ISPs. This network will serve as a platform for developing our own blockchain—and will also allow other blockchains to utilize it. The design is intended to ensure:
 
 - **Security and Decentralization:** Utilizing routing and connectivity protocols (CJDNS, BATMAN-adv, or Babel) to secure communications through encryption and self-organization.
-- **Resilience and Self-Sustainability:** All nodes must operate on 100% renewable energy, promoting an environmentally responsible technology ecosystem.
+- **Resilience and Self-Sustainability:** The goal is for all nodes to operate on renewable energy, promoting an environmentally responsible technology ecosystem.
 - **Interoperability:** The infrastructure will act as the underlying layer (or “substrate”) for blockchains, offering low latency, high security, and scalability.
 
 This document describes the technical architecture and the philosophy behind the network, focusing on connectivity/routing and essential services, while also serving as the foundation for our blockchain development.
@@ -16,7 +20,7 @@ This document describes the technical architecture and the philosophy behind the
 
 ### 2.1. Sustainable and Self-Sustaining Vision
 
-- **100% Renewable Energy:** Every node in the network will run on renewable energy sources (such as solar or wind power), ensuring minimal carbon footprint and promoting environmental sustainability.
+- **100% Renewable Energy:** The design goal is for every node to run on renewable sources (such as solar or wind power). This still has to be validated in real conditions.
 - **Economic Self-Sufficiency:** Nodes managed directly by C-Project will not generate direct profit; their operational yields will be reinvested in network maintenance and upgrades. In contrast, individual users running their own nodes can earn tokens as rewards, thereby fostering a circular economy.
 - **Neutrality and Censorship Resistance:** The network is designed to eliminate single points of failure and rely solely on user collaboration, guaranteeing free and secure access to information.
 
@@ -104,7 +108,7 @@ This document describes the technical architecture and the philosophy behind the
 
 ## 6. Conclusion
 
-The proposed infrastructure for C-Project is built on a decentralized and self-sustaining network where every node operates on 100% renewable energy. It leverages robust technologies—such as CJDNS for routing and IPFS for distributed hosting—to provide a secure, censorship-resistant platform. Coupled with a decentralized DNS system (using options like Handshake, Namecoin, or DHT/IPNS), the network not only ensures security and resistance to censorship but also serves as a foundational “substrate” for deploying blockchains.
+The proposed infrastructure for C-Project is a decentralized network designed so that nodes can run on renewable energy. It would draw on robust technologies—such as CJDNS for routing and IPFS for distributed hosting—to provide a secure, censorship-resistant platform. Coupled with a decentralized DNS system (using options like Handshake, Namecoin, or DHT/IPNS), the network not only ensures security and resistance to censorship but also serves as a foundational “substrate” for deploying blockchains.
 
 This comprehensive solution promotes an ecological, self-sufficient, and highly scalable model, aligned with the vision of a free, decentralized Internet. It lays the groundwork for an ecosystem where community participation and sustainability are key.
 
