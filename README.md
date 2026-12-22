@@ -21,7 +21,7 @@ This document describes the technical architecture and the philosophy behind the
 ### 2.1. Sustainable and Self-Sustaining Vision
 
 - **100% Renewable Energy:** The design goal is for every node to run on renewable sources (such as solar or wind power). This still has to be validated in real conditions.
-- **Economic Self-Sufficiency:** Nodes managed directly by C-Project will not generate direct profit; their operational yields will be reinvested in network maintenance and upgrades. In contrast, individual users running their own nodes can earn tokens as rewards, thereby fostering a circular economy.
+- **Economic Self-Sufficiency:** Nodes managed directly by C-Project will not generate direct profit; their operational yields will be reinvested in network maintenance and upgrades. In contrast, individual users running their own nodes could earn tokens for services the network can verify. No token exists yet.
 - **Neutrality and Censorship Resistance:** The network is designed to eliminate single points of failure and rely solely on user collaboration, guaranteeing free and secure access to information.
 
 ### 2.2. Interoperability with Blockchains
