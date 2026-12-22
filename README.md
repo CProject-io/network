@@ -1,6 +1,6 @@
 # Technical Document: Infrastructure and Services for the C-Project Network
 
-> **Status: design proposal.** This document describes intended behavior, not implemented software. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
+> **Status: design proposal.** No hardware or software has been built yet; this document describes what we intend to build. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
 >
 > The technologies named below are being evaluated; none has been selected or deployed.
 
