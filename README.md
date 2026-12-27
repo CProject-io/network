@@ -6,11 +6,11 @@
 
 ## 1. Introduction
 
-The Carbon Project Foundation (C-Project) aims to build a decentralized network independent of centralized ISPs. This network will serve as a platform for developing our own blockchain—and will also allow other blockchains to utilize it. The design is intended to ensure:
+The Carbon Project Foundation (C-Project) aims to build a decentralized network independent of centralized ISPs, in which every member is a node. Nodes connect directly to each other, in an ad hoc style, and run on their own renewable energy, so that the network is harder to censor or shut down. Our own blockchain is intended to operate over it, and other blockchains could use it too. The design is intended to ensure:
 
 - **Security and Decentralization:** Utilizing routing and connectivity protocols (CJDNS, BATMAN-adv, or Babel) to secure communications through encryption and self-organization.
-- **Resilience and Self-Sustainability:** The goal is for all nodes to operate on renewable energy, promoting an environmentally responsible technology ecosystem.
-- **Interoperability:** The infrastructure will act as the underlying layer (or “substrate”) for blockchains, offering low latency, high security, and scalability.
+- **Resilience and Self-Sustainability:** The goal is for all nodes to operate on their own renewable energy, so that the network can keep working when the power grid does not.
+- **Interoperability:** The infrastructure will act as the underlying layer (or “substrate”) for blockchains. Its speed and latency have not been measured; long-range radio links will be slow.
 
 This document describes the technical architecture and the philosophy behind the network, focusing on connectivity/routing and essential services, while also serving as the foundation for our blockchain development.
 
@@ -21,12 +21,12 @@ This document describes the technical architecture and the philosophy behind the
 ### 2.1. Sustainable and Self-Sustaining Vision
 
 - **100% Renewable Energy:** The design goal is for every node to run on renewable sources (such as solar or wind power). This still has to be validated in real conditions.
-- **Economic Self-Sufficiency:** Nodes managed directly by C-Project will not generate direct profit; their operational yields will be reinvested in network maintenance and upgrades. In contrast, individual users running their own nodes could earn tokens for services the network can verify. No token exists yet.
-- **Neutrality and Censorship Resistance:** The network is designed to eliminate single points of failure and rely solely on user collaboration, guaranteeing free and secure access to information.
+- **Economic Self-Sufficiency (open question):** Nodes managed directly by C-Project would not generate profit. How the network would cover its costs has not been decided; paid services are one possibility. No token exists yet.
+- **Neutrality and Censorship Resistance:** The network is designed to eliminate single points of failure and rely on user collaboration, to help protect free access to information. This is a goal, not a proven property: radio links can be jammed or located, and internet gateways can be blocked.
 
 ### 2.2. Interoperability with Blockchains
 
-- **Platform as a Substrate:** The network is designed so that various blockchains can be deployed and operated on top of it, offering low latency, security, and scalability.
+- **Platform as a Substrate:** The network is designed so that various blockchains can be deployed and operated on top of it.
 - **Support for External Projects:** In addition to our internal blockchain, other chains can be integrated by leveraging standardized protocols and adaptive gateways.
 
 > For a detailed explanation of what "free access" means in practice, and how an external blockchain's node can route its own P2P traffic through this network instead of the public Internet, see [Node OS & Parallel Network](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/os-and-parallel-network.md) in LandingDocs. Note: "Substrate" in this document refers to this network's role as a base transport layer for other blockchains, not the Substrate/Polkadot SDK blockchain framework used to build C-Project's own chain (see `architecture.md` in LandingDocs).
@@ -51,6 +51,11 @@ This document describes the technical architecture and the philosophy behind the
 - **Babel:**
   - **Usage:** A routing protocol known for its fast convergence in heterogeneous and dynamic network topologies.
   - **Benefits:** Provides stability in networks with frequently connecting and disconnecting nodes.
+
+#### **Reticulum**
+- **Description:** An encrypted networking stack that can run over LoRa radio, WiFi and ordinary networks.
+- **What we tested:** Four virtual nodes on one computer exchanged encrypted messages and found another path when one went down. No radios were involved. See the [network test](https://github.com/CProject-io/nodo/blob/main/experiments/red-minima/README.en.md).
+- **Consideration:** Its license restricts some uses, so it does not fit the usual definition of open source.
 
 > The choice among these protocols will depend on the deployed hardware and the technical expertise of the node operators, ensuring flexibility and adaptability in the network rollout.
 
@@ -98,7 +103,7 @@ This document describes the technical architecture and the philosophy behind the
 ## 5. Integration with Blockchain and Future Expansions
 
 - **Substrate for Blockchain Deployment:**
-  - The network will be designed to support the deployment of both our internal blockchain and third-party chains, offering low latency, security, and scalability.
+  - The network will be designed to support the deployment of both our internal blockchain and third-party chains.
   - We will define APIs and integration protocols that enable other projects to connect their blockchains to the C-Project infrastructure, leveraging its connectivity and distributed services.
 
 - **Interoperability:**
@@ -108,7 +113,7 @@ This document describes the technical architecture and the philosophy behind the
 
 ## 6. Conclusion
 
-The proposed infrastructure for C-Project is a decentralized network designed so that nodes can run on renewable energy. It would draw on robust technologies—such as CJDNS for routing and IPFS for distributed hosting—to provide a secure, censorship-resistant platform. Coupled with a decentralized DNS system (using options like Handshake, Namecoin, or DHT/IPNS), the network not only ensures security and resistance to censorship but also serves as a foundational “substrate” for deploying blockchains.
+The proposed infrastructure for C-Project is a decentralized network designed so that nodes can run on renewable energy. It would draw on robust technologies—such as CJDNS for routing and IPFS for distributed hosting—to provide a platform that is harder to censor. Coupled with a decentralized DNS system (using options like Handshake, Namecoin, or DHT/IPNS), the network is also meant to serve as a foundational “substrate” for deploying blockchains.
 
 This comprehensive solution promotes an ecological, self-sufficient, and highly scalable model, aligned with the vision of a free, decentralized Internet. It lays the groundwork for an ecosystem where community participation and sustainability are key.
 
