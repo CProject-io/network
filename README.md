@@ -6,7 +6,7 @@
 
 ## 1. Introduction
 
-The Carbon Project Foundation (C-Project) aims to build a decentralized network independent of centralized ISPs, in which every member is a node. Nodes connect directly to each other, in an ad hoc style, and run on their own renewable energy, so that the network is harder to censor or shut down. Our own blockchain is intended to operate over it, and other blockchains could use it too. The design is intended to ensure:
+C-Project aims to build a decentralized network independent of centralized ISPs, in which every member is a node. Nodes connect directly to each other, in an ad hoc style, and run on their own renewable energy, so that the network is harder to censor or shut down. Our own blockchain is intended to operate over it, and other blockchains could use it too. The design is intended to ensure:
 
 - **Security and Decentralization:** Utilizing routing and connectivity protocols (CJDNS, BATMAN-adv, or Babel) to secure communications through encryption and self-organization.
 - **Resilience and Self-Sustainability:** The goal is for all nodes to operate on their own renewable energy, so that the network can keep working when the power grid does not.
